@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi Sunda — portal edukasi budaya, sejarah, kesenian, wisata, dan kuliner Jawa Barat.">
+  <title>Jelajahi Sunda — Menyusuri Warisan Tanah Pasundan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <a class="brand" href="#beranda" aria-label="Jelajahi Sunda - Beranda">
+      <span class="brand-mark"><img src="images/jelajahsunda.jpeg" alt="Logo Jelajahi Sunda" onerror="window.logoFail&&logoFail(this)"></span><span>JELAJAHI<span class="brand-light">SUNDA</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      
+      <a href="#tentang" class="nav-link">Tentang Kami</a>
+      <a href="#sejarah" class="nav-link">Sejarah Sunda</a>
+      <a href="#budaya" class="nav-link">Budaya & Tradisi</a>
+      <a href="#kesenian" class="nav-link">Kesenian</a>
+      <a href="#wisata" class="nav-link">Wisata</a>
+      <a href="#kuliner" class="nav-link">Kuliner</a>
+    </nav>
+    <button class="search-trigger" id="searchTrigger" aria-label="Buka pencarian">⌕</button>
+  </header>
+
+  <div class="search-panel" id="searchPanel" aria-hidden="true">
+    <div class="search-inner">
+      <span class="search-icon">⌕</span>
+      <input id="siteSearch" type="search" placeholder="Cari budaya, tempat, kesenian, kuliner..." autocomplete="off">
+      <button id="closeSearch" aria-label="Tutup pencarian">✕</button>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <main>
+    <section class="page active" id="beranda" data-page="beranda">
+      <div class="hero">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow light">SAPAAN HANGAT DARI TANAH PASUNDAN</p>
+          <h1>Jelajahi Keindahan<br>dan Kekayaan <em>Budaya Sunda.</em></h1>
+          <p class="hero-copy">Dari jejak kerajaan hingga pesona alam, temukan cerita, tradisi, dan rasa yang membentuk identitas Jawa Barat.</p>
+          <a class="btn btn-gold" href="#budaya">Mulai Menjelajah <span>↗</span></a>
+          <div class="hero-note"><span class="note-line"></span> MENGENAL · MEMAHAMI · MELESTARIKAN</div>
+        </div>
+        <div class="hero-side-label">WEST JAVA · INDONESIA</div>
+        <div class="hero-count"><strong>01</strong><span> / 07</span></div>
+        <div class="hero-controls"><button id="heroPrev" aria-label="Slide sebelumnya">←</button><button id="heroNext" aria-label="Slide berikutnya">→</button></div>
+      </div>
+
+      <section class="intro section-wrap">
+        <div class="intro-art">
+          <div class="art-frame"><img src="images/tugukujang2.jpg" alt="Pemandangan pegunungan dan alam Jawa Barat"></div>
+          <div class="art-stamp">TANAH<br><b>PASUNDAN</b><span>✦</span></div>
+          <div class="art-caption">01 — Alam yang menyimpan cerita</div>
+        </div>
+        <div class="intro-text">
+          <p class="eyebrow">LEBIH DEKAT DENGAN SUNDA</p>
+          <h2>Sebuah warisan,<br><em>berjuta cerita.</em></h2>
+          <p>Sunda bukan hanya nama sebuah wilayah. Ia hidup dalam bahasa yang santun, kesenian yang penuh makna, tradisi yang diwariskan, hingga bentang alam yang memikat.</p>
+          <p>Jelajahi Sunda mengajak siapa pun untuk mengenal kekayaan tersebut dengan cara yang lebih dekat, menarik, dan mudah dipahami.</p>
+          
+        </div>
+      </section>
+
+      <section class="category-section">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <div><p class="eyebrow">MULAI DARI SINI</p><h2>Temukan sisi <em>Sunda.</em></h2></div>
+            <p>Setiap sudut Pasundan memiliki kisah. Pilih perjalanan yang ingin kamu kenali.</p>
+          </div>
+          <div class="category-grid">
+            <a class="category-card" href="#sejarah"><span class="category-no">01</span><span class="category-icon">⌛</span><h3>Sejarah</h3><p>Menelusuri jejak masa lalu Pasundan.</p><span class="card-arrow">↗</span></a>
+            <a class="category-card" href="#budaya"><span class="category-no">02</span><span class="category-icon">⌂</span><h3>Budaya & Tradisi</h3><p>Mengenal adat dan nilai kehidupan.</p><span class="card-arrow">↗</span></a>
+            <a class="category-card" href="#kesenian"><span class="category-no">03</span><span class="category-icon">♬</span><h3>Kesenian</h3><p>Irama, gerak, dan karya khas Sunda.</p><span class="card-arrow">↗</span></a>
+            <a class="category-card" href="#wisata"><span class="category-no">04</span><span class="category-icon">⌖</span><h3>Wisata</h3><p>Menjelajah alam dan destinasi Jawa Barat.</p><span class="card-arrow">↗</span></a>
+            <a class="category-card" href="#kuliner"><span class="category-no">05</span><span class="category-icon">✿</span><h3>Kuliner</h3><p>Mencicipi cita rasa dari tanah Pasundan.</p><span class="card-arrow">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature section-wrap">
+        <div class="feature-copy"><p class="eyebrow">CERITA PILIHAN</p><h2>Budaya yang terus<br><em>hidup dan tumbuh.</em></h2><p>Warisan budaya bukan sekadar peninggalan masa lalu. Ia terus hadir melalui karya para seniman, perayaan tradisi, dan keseharian masyarakat.</p></div>
+        <div class="feature-image"><img src="images/wayanggolek.jpg" alt="Karya seni dan ornamen tradisional"><div class="image-label">WARISAN YANG TAK LEKANG</div></div>
+      </section>
+
+      <section class="quote-band"><div class="quote-mark">“</div><blockquote>Someah hade ka semah.<br><em>Ramah dan baik kepada setiap tamu.</em></blockquote><p>Falsafah keramahan masyarakat Sunda</p><div class="quote-pattern"></div></section>
+
+      <section class="latest section-wrap">
+        <div class="section-heading"><div><p class="eyebrow">RUANG PENGETAHUAN</p><h2>Jelajah <em>pilihan.</em></h2></div></div>
+        <div class="latest-grid">
+          <article class="latest-card"><img src="images/cipageran.jpg" alt="Pegunungan berkabut"><div><span>WISATA · 5 MENIT BACA</span><h3>Pesona alam yang menjadi kebanggaan Jawa Barat</h3></div></article>
+          <article class="latest-card"><img src="images/jaipong.jpg" alt="Aktivitas seni dan kerajinan"><div><span>BUDAYA · 4 MENIT BACA</span><h3>Menjaga tradisi agar tetap dikenal generasi muda</h3></div></article>
+          <article class="latest-card"><img src="images/makanan.jpg" alt="Hidangan makanan"><div><span>KULINER · 3 MENIT BACA</span><h3>Ragam rasa dalam sajian khas tanah Pasundan</h3></div></article>
+        </div>
+      </section>
+    <section class="contact-band" id="kontak">
+        <div class="section-wrap contact">
+          <div class="contact-copy">
+            <p class="eyebrow">HUBUNGI KAMI</p>
+            <h2>Punya saran atau <em>cerita?</em></h2>
+            <p>Ada budaya, tempat, atau kuliner Sunda yang belum kami bahas? Tulis di sini. Setiap masukan membantu kami melengkapi ruang belajar ini.</p>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field"><label for="cfName">Nama</label><input id="cfName" name="nama" type="text" autocomplete="name" placeholder="Nama lengkap Anda" required><span class="field-error" aria-live="polite"></span></div>
+            <div class="field"><label for="cfEmail">Email</label><input id="cfEmail" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required><span class="field-error" aria-live="polite"></span></div>
+            <div class="field"><label for="cfTopic">Topik</label><select id="cfTopic" name="topik"><option>Saran untuk situs</option><option>Pertanyaan</option><option>Usul konten budaya</option><option>Lainnya</option></select></div>
+            <div class="field"><label for="cfMessage">Pesan</label><textarea id="cfMessage" name="pesan" rows="5" maxlength="500" placeholder="Tulis pesan Anda di sini..." required></textarea><span class="field-error" aria-live="polite"></span><span class="field-count" id="cfCount">0 / 500</span></div>
+            <div class="form-actions"><button class="btn btn-gold" type="submit">Kirim pesan <span>↗</span></button><p class="form-status" id="cfStatus" role="status" aria-live="polite"></p></div>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <section class="page content-page" id="tentang" data-page="tentang">
+      <div class="page-hero"><p class="eyebrow light">TENTANG KAMI</p><h1>Mengenal Sunda,<br><em>merawat cerita.</em></h1><p>Ruang digital untuk mengenal kekayaan tanah Pasundan.</p></div>
+      <div class="section-wrap about-layout"><div><p class="eyebrow">SIAPA KAMI</p><h2>Berangkat dari rasa ingin <em>tahu.</em></h2></div><div class="long-copy"><p><strong>Jelajahi Sunda</strong> adalah portal edukasi digital yang memperkenalkan sejarah, budaya, tradisi, kesenian, wisata, dan kuliner masyarakat Sunda di Jawa Barat.</p><p>Website ini hadir sebagai ruang belajar yang menyajikan informasi dalam format yang mudah dijelajahi. Kami percaya bahwa mengenal budaya sendiri merupakan langkah awal untuk menghargai keberagaman dan menjaga warisan antargenerasi.</p></div></div>
+      <div class="mission-wrap"><div class="mission-card"><span>01 / VISI</span><h3>Menjadi jendela digital untuk mengenal kekayaan budaya Sunda secara menarik dan mudah diakses.</h3></div><div class="mission-card"><span>02 / MISI</span><h3>Menyajikan informasi edukatif, memperkenalkan warisan lokal, dan menumbuhkan kepedulian generasi muda.</h3></div><div class="mission-card"><span>03 / TUJUAN</span><h3>Mendorong masyarakat untuk mengenal, menghargai, serta ikut melestarikan budaya Sunda.</h3></div></div>
+      <div class="callout section-wrap"><p class="eyebrow">SATU LANGKAH KECIL</p><h2>Kenali budayanya.<br><em>Jaga keberlanjutannya.</em></h2></div>
+    </section>
+
+    <section class="page content-page" id="sejarah" data-page="sejarah">
+      <div class="page-hero"><p class="eyebrow light">JEJAK MASA LALU</p><h1>Sejarah <em>Sunda.</em></h1><p>Menyusuri perjalanan panjang masyarakat dan peradaban di Tatar Sunda.</p></div>
+      <div class="section-wrap article-intro"><p class="eyebrow">GARIS WAKTU</p><h2>Dari kerajaan awal hingga<br><em>masa kini.</em></h2><p>Sejarah Sunda terbentuk melalui perkembangan kerajaan, hubungan antardaerah, serta perubahan sosial dan budaya. Berikut beberapa periode pentingnya. <strong>Tekan tiap periode untuk melihat gambar dan penjelasannya.</strong></p></div>
+      <div class="timeline section-wrap">
+        <article class="timeline-item" data-detail-group="sejarah" data-detail-index="0" role="button" tabindex="0" aria-label="Lihat detail dan gambar: Kerajaan Tarumanegara"><span class="time-date">ABAD KE-4–7 M</span><div><h3>Kerajaan Tarumanegara</h3><p>Tarumanegara merupakan salah satu kerajaan Hindu tertua yang diketahui di wilayah Jawa bagian barat. Keberadaannya dikenal melalui sejumlah prasasti, antara lain Prasasti Ciaruteun dan Tugu, yang berkaitan dengan Raja Purnawarman.</p><span class="time-more">Lihat gambar &amp; detail <i>↗</i></span></div></article>
+        <article class="timeline-item" data-detail-group="sejarah" data-detail-index="1" role="button" tabindex="0" aria-label="Lihat detail dan gambar: Kerajaan Sunda"><span class="time-date">ABAD KE-7–14 M</span><div><h3>Kerajaan Sunda</h3><p>Setelah masa Tarumanegara, sumber sejarah mencatat perkembangan Kerajaan Sunda. Pusat kekuasaannya mengalami perubahan sepanjang masa dan kerajaan ini memiliki hubungan politik serta perdagangan dengan wilayah lain.</p><span class="time-more">Lihat gambar &amp; detail <i>↗</i></span></div></article>
+        <article class="timeline-item" data-detail-group="sejarah" data-detail-index="2" role="button" tabindex="0" aria-label="Lihat detail dan gambar: Pajajaran dan Pakuan"><span class="time-date">ABAD KE-14–16 M</span><div><h3>Pajajaran dan Pakuan</h3><p>Pakuan Pajajaran dikenal sebagai pusat pemerintahan Kerajaan Sunda pada periode akhir. Masa ini sering dikaitkan dengan tokoh Sri Baduga Maharaja, yang dalam tradisi populer dikenal sebagai Prabu Siliwangi.</p><span class="time-more">Lihat gambar &amp; detail <i>↗</i></span></div></article>
+        <article class="timeline-item" data-detail-group="sejarah" data-detail-index="3" role="button" tabindex="0" aria-label="Lihat detail dan gambar: Perubahan kekuasaan dan masyarakat"><span class="time-date">ABAD KE-16–19 M</span><div><h3>Perubahan kekuasaan dan masyarakat</h3><p>Perkembangan Islam, tumbuhnya pusat-pusat kekuasaan baru, serta perubahan jaringan perdagangan membentuk kehidupan masyarakat di berbagai wilayah Jawa Barat.</p><span class="time-more">Lihat gambar &amp; detail <i>↗</i></span></div></article>
+        <article class="timeline-item" data-detail-group="sejarah" data-detail-index="4" role="button" tabindex="0" aria-label="Lihat detail dan gambar: Budaya Sunda terus berkembang"><span class="time-date">MASA KINI</span><div><h3>Budaya Sunda terus berkembang</h3><p>Bahasa, seni, tradisi, dan nilai kehidupan Sunda tetap hidup berdampingan dengan perkembangan zaman. Pelestarian berlangsung melalui keluarga, komunitas, pendidikan, dan ruang budaya.</p><span class="time-more">Lihat gambar &amp; detail <i>↗</i></span></div></article>
+      </div>
+      <p class="source-note section-wrap">Catatan: periodisasi sejarah disajikan secara ringkas. Nama tokoh, kronologi, dan interpretasi sejumlah peristiwa dapat berbeda menurut sumber sejarah yang digunakan.</p>
+    </section>
+
+    <section class="page content-page" id="budaya" data-page="budaya">
+      <div class="page-hero"><p class="eyebrow light">IDENTITAS DAN KEHIDUPAN</p><h1>Budaya <em>& Tradisi.</em></h1><p>Nilai, adat, dan kebiasaan yang diwariskan dari generasi ke generasi.</p></div>
+      <div class="section-wrap listing-wrap"><div class="section-heading"><div><p class="eyebrow">KENALI LEBIH DEKAT</p><h2>Ragam warisan <em>Pasundan.</em></h2></div><p>Telusuri unsur budaya yang tumbuh dalam kehidupan masyarakat Sunda.</p></div><div class="filter-bar" data-filter-group="budaya"><button class="filter-btn active" data-filter="semua">Semua</button><button class="filter-btn" data-filter="arsitektur">Arsitektur</button><button class="filter-btn" data-filter="adat">Adat & Tradisi</button><button class="filter-btn" data-filter="identitas">Identitas</button></div><div class="info-grid" id="budayaGrid"></div></div>
+    </section>
+
+    <section class="page content-page" id="kesenian" data-page="kesenian">
+      <div class="page-hero"><p class="eyebrow light">EKSPRESI TANAH PASUNDAN</p><h1>Kesenian <em>Sunda.</em></h1><p>Suara, gerak, dan pertunjukan yang menyimpan nilai serta cerita.</p></div>
+      <div class="section-wrap listing-wrap">
+        <div class="video-feature" id="jaipongVideo">
+          <div class="video-player" id="jaipongBox">
+            <video id="jaipongPlayer" controls preload="metadata" playsinline poster="images/jaipong.jpg">
+              <source src="videos/tari-jaipong.mp4" type="video/mp4">
+              Browser Anda belum mendukung pemutar video.
+            </video>
+            <div class="video-missing"><strong>Video belum ditemukan</strong><span>Letakkan file video di <code>videos/tari-jaipong.mp4</code></span></div>
+          </div>
+          <div class="video-copy">
+            <span class="video-badge">▶ VIDEO PERTUNJUKAN</span>
+            <h3>Tari Jaipong</h3>
+            <p>Jaipongan adalah tari pergaulan khas Jawa Barat yang dikenal lewat gerak dinamis, ekspresi kuat, dan iringan kendang yang enerjik. Tonton cuplikan pertunjukannya di sini.</p>
+            <ul><li>Berkembang pada paruh kedua abad ke-20</li><li>Dikaitkan dengan kreativitas Gugum Gumbira</li><li>Memadukan unsur ketuk tilu dan gaya tari tradisi</li></ul>
+          </div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">SENI TRADISIONAL</p><h2>Harmoni dalam <em>karya.</em></h2></div><p>Kenali berbagai bentuk kesenian yang tumbuh dan berkembang di Jawa Barat.</p></div><div class="filter-bar" data-filter-group="kesenian"><button class="filter-btn active" data-filter="semua">Semua</button><button class="filter-btn" data-filter="musik">Musik</button><button class="filter-btn" data-filter="pertunjukan">Pertunjukan</button><button class="filter-btn" data-filter="tari">Tari</button></div><div class="info-grid" id="kesenianGrid"></div></div>
+    </section>
+
+    <section class="page content-page" id="wisata" data-page="wisata">
+      <div class="page-hero"><p class="eyebrow light">PESONA JAWA BARAT</p><h1>Jelajah <em>Wisata.</em></h1><p>Dari kawah vulkanik hingga pantai, temukan lanskap yang memikat.</p></div>
+      <div class="section-wrap listing-wrap"><div class="section-heading"><div><p class="eyebrow">DESTINASI PILIHAN</p><h2>Alam yang memanggil <em>pulang.</em></h2></div><p>Inspirasi perjalanan untuk mengenal keindahan alam dan ruang budaya Jawa Barat.</p></div><div class="filter-bar" data-filter-group="wisata"><button class="filter-btn active" data-filter="semua">Semua</button><button class="filter-btn" data-filter="alam">Wisata Alam</button><button class="filter-btn" data-filter="budaya">Wisata Budaya</button></div><div class="info-grid" id="wisataGrid"></div></div>
+    </section>
+
+    <section class="page content-page" id="kuliner" data-page="kuliner">
+      <div class="page-hero"><p class="eyebrow light">RASA DARI TANAH PASUNDAN</p><h1>Kuliner <em>Sunda.</em></h1><p>Kesegaran, kesederhanaan, dan kehangatan dalam setiap sajian.</p></div>
+      <div class="section-wrap listing-wrap"><div class="section-heading"><div><p class="eyebrow">JELAJAHI RASA</p><h2>Kenali sajian <em>khasnya.</em></h2></div><p>Beragam hidangan dengan bahan lokal, racikan bumbu, dan karakter rasa yang khas.</p></div><div class="filter-bar" data-filter-group="kuliner"><button class="filter-btn active" data-filter="semua">Semua</button><button class="filter-btn" data-filter="makanan">Makanan</button><button class="filter-btn" data-filter="camilan">Camilan</button><button class="filter-btn" data-filter="minuman">Minuman</button></div><div class="info-grid" id="kulinerGrid"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><div class="footer-brand"><div class="brand brand-footer"><span class="brand-mark"><img src="images/logo.png" alt="Logo Jelajahi Sunda" onerror="window.logoFail&&logoFail(this)"></span><span>JELAJAHI<span class="brand-light">SUNDA</span></span></div><p>Menjelajahi cerita, merawat warisan, dan mengenal lebih dekat kekayaan tanah Pasundan.</p></div><div class="footer-motto"><span>ᮞᮥᮔ᮪ᮓ</span><p>Someah, hade ka semah.</p><small>Ramah kepada setiap tamu.</small></div></div>
+    <div class="footer-bottom"><span>© 2026 JELAJAHI SUNDA</span><span>Dibuat untuk mengenal dan merawat budaya.</span></div>
+  </footer>
+
+  <button id="backToTop" class="back-top" aria-label="Kembali ke atas">↑</button>
+  <div class="modal" id="detailModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close-modal aria-label="Tutup">✕</button><img id="modalImage" src="" alt=""><div class="modal-content"><p class="eyebrow" id="modalCategory"></p><h2 id="modalTitle"></h2><p id="modalDescription"></p><p class="modal-extra" id="modalExtra"></p></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
